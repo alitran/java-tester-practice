@@ -9,8 +9,5 @@
         <module name="java-tester-practice" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel>
-      <module name="java-tester-practice" target="17" />
-    </bytecodeTargetLevel>
   </component>
 </project>
